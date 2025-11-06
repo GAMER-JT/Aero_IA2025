@@ -1,0 +1,7 @@
+{
+  "name": "Aero IA",
+  "description": "A chat-based AI assistant for generating and editing images.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
